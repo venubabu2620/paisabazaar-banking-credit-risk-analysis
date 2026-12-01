@@ -1,4 +1,7 @@
 # Paisabazaar Banking Credit Risk & Customer Behaviour Analysis
+## Dashboard Preview
+
+![Paisabazaar Banking Fraud Analysis](images/dashboard-preview.png)
 
 ## Project Overview
 
